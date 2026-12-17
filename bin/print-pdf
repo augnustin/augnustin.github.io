@@ -11,7 +11,7 @@ set -euo pipefail
 
 cd "$(dirname "$0")/.."
 
-JEKYLL="${JEKYLL:-$(command -v jekyll || echo "$HOME/.gem/ruby/3.0.0/bin/jekyll")}"
+JEKYLL="${JEKYLL:-$(command -v jekyll || ruby -e 'print Gem.user_dir, "/bin/jekyll"')}"
 CHROME="${CHROME:-$(command -v google-chrome || command -v chromium || command -v chromium-browser)}"
 PORT="${PORT:-4010}"
 

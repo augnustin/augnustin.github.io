@@ -3,7 +3,7 @@
 
 meta:
   title: Resume · Augustin Riedinger
-  description: Resume of Augustin Riedinger, AI fullstack web engineer.
+  description: Resume of Augustin Riedinger, fullstack web engineer.
   locale: en_US
   image: /img/og-en.jpg
 
@@ -15,7 +15,7 @@ toolbar:
   zoom_reset: Reset zoom
 
 identity:
-  role: AI fullstack web engineer
+  role: Fullstack web engineer
   quote: “Passionate and pragmatic.”
   portrait_alt: Portrait of Augustin Riedinger
   location: Montpellier, France

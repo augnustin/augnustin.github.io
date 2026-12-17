@@ -100,7 +100,7 @@ row. Contacts: email + phone on the first row, web links on the second.
 ## CSS conventions
 
 - BEM-ish names: block (`.job`), element (`.job__title`), modifier (`.job--current`, `.cell--strong`).
-- Helpers: `.hex` (hexagon `clip-path`), `.eyebrow` (mono uppercase label), `.section-title`.
+- Helpers: `.hex` (hexagon `clip-path`), `.section-title`, `.subtitle` (small title: missions, languages, off screen).
 - The base reset zeroes margins on `h1`–`h5`, `p`, `ul`, `ol`: add any other element you introduce.
 - Honeycomb: rows come from `skills` in `profile.yml` (currently 2-3-2); each row is centered, so rows of
   different lengths interlock. Geometry derives from `--cell-w` / `--cell-gap`, label size from `--cell-font`;
@@ -115,7 +115,7 @@ row. Contacts: email + phone on the first row, web links on the second.
 
 ```sh
 gem install --user-install jekyll:'~>3.10' webrick   # once; GitHub Pages runs Jekyll 3.10
-~/.gem/ruby/3.0.0/bin/jekyll serve                    # http://localhost:4000 and /en/
+"$(ruby -e 'print Gem.user_dir')/bin/jekyll" serve      # http://localhost:4000 and /en/
 ```
 
 - Desktop: two A4 sheets per language, nothing cut at the bottom of either.

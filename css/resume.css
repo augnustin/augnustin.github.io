@@ -7,18 +7,18 @@
 /* ---------- Tokens ---------- */
 
 :root {
-  /* Palette */
-  --accent: #1e3a5f; /* deep navy: masthead, headings, strong cells */
-  --signal: #d9b26f; /* sand: highlights (portrait frame, AI cell, missions title) */
+  /* Palette: values from the "Augustin Riedinger" design system (its token name in brackets) */
+  --accent: #1e3a5f; /* [navy-700] masthead, headings, strong cells */
+  --build: #3fa37f; /* [green-500] portrait frame, role hexagons, location dot, AI cell, and the missions: bar, title, durations */
   --ink: #12161c;
   --ink-soft: #3a3f4a;
   --ink-muted: #5b616e;
   --line: #dce3ec;
   --paper: #f2f3f5;
-  --desk: #c9cfd8; /* background around the sheet */
+  --desk: #e9edf2; /* background around the sheet */
   --on-accent: #ffffff;
   --on-accent-muted: #8fa6c4;
-  --available: #6fcf97;
+  --shadow-sheet: 0 1px 2px rgb(18 36 59 / 0.08), 0 18px 48px rgb(18 36 59 / 0.12);
 
   /* Type */
   --font-display: "Arvo", Georgia, serif;
@@ -96,7 +96,7 @@ a:hover {
 }
 
 a:focus-visible {
-  outline: 2px solid var(--signal);
+  outline: 2px solid var(--build);
   outline-offset: 2px;
 }
 
@@ -115,10 +115,10 @@ svg {
   clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
 }
 
-.eyebrow {
-  font: 500 var(--text-xs) / 1 var(--font-mono);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+/* Small title: missions, languages, off screen */
+.subtitle {
+  font: 700 var(--text-lg) / 1.2 var(--font-display);
+  letter-spacing: -0.01em;
   color: var(--accent);
 }
 
@@ -126,6 +126,7 @@ svg {
   white-space: pre-line; /* a newline in the i18n string forces the line break */
   font: 700 var(--text-xl) / 1 var(--font-display);
   letter-spacing: -0.03em;
+  color: var(--accent);
 }
 
 /* ---------- Sheet (the A4 page) ---------- */
@@ -141,9 +142,7 @@ svg {
   display: flex;
   flex-direction: column;
   background: var(--paper);
-  box-shadow:
-    0 1px 2px rgb(18 22 28 / 0.12),
-    0 12px 40px rgb(18 22 28 / 0.18);
+  box-shadow: var(--shadow-sheet);
 }
 
 .sheet > * {
@@ -319,11 +318,11 @@ svg {
   width: 12px;
   height: 14px;
   flex: none;
-  background: var(--signal);
+  background: var(--build);
 }
 
 .identity__quote {
-  margin-top: 8px;
+  margin-top: 14px; /* with .contacts margin-top: optically centered between the role and the pills */
   font: italic 400 var(--text-lg) / 1.3 var(--font-serif);
   letter-spacing: 0.01em;
   color: var(--on-accent-muted);
@@ -333,7 +332,7 @@ svg {
   width: 120px;
   height: 138px;
   padding: 4px;
-  background: var(--signal);
+  background: var(--build);
 }
 
 .portrait img {
@@ -347,7 +346,7 @@ svg {
   display: flex;
   flex-direction: column;
   gap: 9px;
-  margin-top: 22px;
+  margin-top: 16px;
 }
 
 .contacts__row {
@@ -391,7 +390,7 @@ svg {
   width: 6px;
   height: 6px;
   border-radius: 999px;
-  background: var(--available);
+  background: var(--build);
 }
 
 /* ---------- 01 · Hive (skills) ---------- */
@@ -461,13 +460,14 @@ svg {
   color: var(--on-accent);
 }
 
-.cell--signal {
-  background: var(--signal);
+.cell--build {
+  background: var(--build);
+  color: var(--on-accent);
 }
 
 .cell--featured {
   font: 700 calc(var(--cell-w) * 0.3) / 1 var(--font-display);
-  letter-spacing: -0.02em;
+  letter-spacing: 0.05em; /* the serifs of "IA" touch without it */
 }
 
 /* ---------- 02 · Logbook (experience) ---------- */
@@ -536,13 +536,11 @@ svg {
 .missions,
 .missions__list--continued {
   padding-left: 14px;
-  border-left: 3px solid var(--signal);
+  border-left: 3px solid var(--build);
 }
 
 .missions__title {
-  font: 700 var(--text-lg) / 1.2 var(--font-display);
-  letter-spacing: -0.01em;
-  color: var(--signal);
+  color: var(--build);
 }
 
 .missions__list {
@@ -565,7 +563,7 @@ svg {
 
 .mission__duration {
   font: 500 var(--text-xs) / 1.75 var(--font-mono);
-  color: var(--accent);
+  color: var(--build);
 }
 
 .mission__title {
@@ -855,7 +853,7 @@ svg {
     grid-column: auto;
   }
 
-  .missions__title {
+  .subtitle {
     font-size: 18px;
   }
 

@@ -133,7 +133,7 @@
                   </h3>
                 <p class="job__desc">{{ tj.description }}</p>
                 <section class="missions" aria-labelledby="missions-title">
-                  <h4 class="missions__title" id="missions-title">{{ t.logbook.missions }}</h4>
+                  <h4 class="subtitle missions__title" id="missions-title">{{ t.logbook.missions }}</h4>
                   <ol class="missions__list">
                     {%- for mission in p.missions %}
                     {%- if mission.id == p.page_break %}{% break %}{% endif %}
@@ -212,7 +212,7 @@
 
         <footer class="closing">
           <section class="closing__col closing__col--wide" aria-labelledby="languages-title">
-            <h2 class="eyebrow" id="languages-title">{{ t.languages.title }}</h2>
+            <h2 class="subtitle" id="languages-title">{{ t.languages.title }}</h2>
             <ul class="languages">
               {%- for spoken in p.spoken %}
               <li class="language">
@@ -224,7 +224,7 @@
           </section>
 
           <section class="closing__col" aria-labelledby="hobbies-title">
-            <h2 class="eyebrow" id="hobbies-title">{{ t.hobbies.title }}</h2>
+            <h2 class="subtitle" id="hobbies-title">{{ t.hobbies.title }}</h2>
             <p class="hobbies">{{ t.hobbies.text }}</p>
           </section>
         </footer>

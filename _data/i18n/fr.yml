@@ -3,7 +3,7 @@
 
 meta:
   title: CV · Augustin Riedinger
-  description: CV d'Augustin Riedinger, ingénieur web fullstack IA.
+  description: CV d'Augustin Riedinger, ingénieur web fullstack.
   locale: fr_FR
   image: /img/og-fr.jpg
 
@@ -15,7 +15,7 @@ toolbar:
   zoom_reset: Réinitialiser le zoom
 
 identity:
-  role: Ingénieur web fullstack IA
+  role: Ingénieur web fullstack
   quote: « Passionné et pragmatique. »
   portrait_alt: Portrait d'Augustin Riedinger
   location: Montpellier, France
